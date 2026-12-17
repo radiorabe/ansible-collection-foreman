@@ -4,6 +4,7 @@
     server_url: "{{ foreman_server_url | default(omit) }}"
     username: "{{ foreman_username | default(omit) }}"
     password: "{{ foreman_password | default(omit) }}"
+    validate_certs: "{{ foreman_validate_certs | default(omit) }}"
     state: "{{ foreman_provisioning_templates_item.state | default(omit) }}"
     audit_comment: "{{ foreman_provisioning_templates_item.audit_comment | default(omit) }}"
     kind: "{{ foreman_provisioning_templates_item.kind | default(omit) }}"
