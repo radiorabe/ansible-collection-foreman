@@ -15,5 +15,5 @@ dependencies:
   theforeman.foreman: ">=4.2.0"
 repository: https://github.com/radiorabe/ansible-collection-foreman
 documentation: https://github.com/radiorabe/ansible-collection-foreman/blob/main/README.md
-homepage: hhttps://github.com/radiorabe/ansible-collection-foreman
+homepage: https://github.com/radiorabe/ansible-collection-foreman
 issues: https://github.com/radiorabe/ansible-collection-foreman/issues
